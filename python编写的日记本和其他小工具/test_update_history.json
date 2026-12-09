@@ -1,0 +1,12 @@
+[
+    {
+        "banben": "1.0.4",
+        "update_time": "2026-04-27",
+        "update_content": "这版可以更新数据了，可以多次复用"
+    },
+    {
+        "banben": "1.0.5",
+        "update_time": "2026-05-16",
+        "update_content": "精简了下，直接用列表存储了"
+    }
+]
