@@ -1,3 +1,4 @@
+
 #""" 把自己写的两个程序放在一起 """
 import diary
 import account_book
@@ -13,7 +14,7 @@ while True:
     print('\n请选择软件功能：\n 1.记事本。\n 2.记账。\n 0.退出\n')
     choice=input('请输入您的选择：')
     if choice=='1':
-        print('您选择了记事本')
+        print('您选择了记事本! 请输入密码：')
         diary.main()
     elif choice=='2':
         print('您选择了记账')

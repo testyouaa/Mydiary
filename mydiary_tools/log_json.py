@@ -3,7 +3,7 @@ import json
 import os 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__)) #绝对路径写法要记住
 json_file_path = os.path.join(SCRIPT_DIR, "update.json")
-print('更新记录文件路径：',json_file_path)
+#print('更新记录文件路径：',json_file_path)
 
 update_list={
     "version":"1.0.5",
@@ -44,7 +44,7 @@ def show_log():
 #         print(test)
 # #########
 #下面文件在更新软件时候手动运行，写入更新记录，运行完了要注释掉
-write_json(update_list)
+#write_json(update_list)
 
 #show_log() #读取log
 #############

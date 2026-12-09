@@ -264,7 +264,7 @@ def show_update_conntent():#显示软件更新过程函数
     tools.logging.info(f'用户查看软件更新过程')
 def main():    
     #主程序开始，简单的输入密码保护
-    print('欢迎来到记事本！')
+    #print('欢迎来到记事本！')
     a='asdf'#password
     if input()!=a:
         print('密码错误')
