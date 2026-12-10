@@ -9,7 +9,7 @@ import tools
 """ 多行注释用CTRL、SHIFT、A """
 logging=tools.setup_logging()
 logging.info(f'用户登录')
-print('\n欢迎使用serostar写的小工具！')
+print('欢迎使用serostar写的小工具！')
 while True:
     print('\n请选择软件功能：\n 1.记事本。\n 2.记账。\n 0.退出\n')
     choice=input('请输入您的选择：')
