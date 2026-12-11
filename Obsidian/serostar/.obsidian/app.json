@@ -1,3 +1,7 @@
 {
-  "openBehavior": "daily"
+  "openBehavior": "daily",
+  "newFileLocation": "current",
+  "newFileFolderPath": "00-Inbox",
+  "attachmentFolderPath": "./attachment",
+  "livePreview": false
 }
