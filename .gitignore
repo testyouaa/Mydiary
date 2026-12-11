@@ -1,3 +1,23 @@
-__pycache__/
+# --- 通用忽略 ---
+.DS_Store
+Thumbs.db
+
+# --- Obsidian (serostar 库) 专属忽略 ---
+# 匹配任意子目录下的 .obsidian 文件夹里的特定文件
+**/.obsidian/workspace.json
+**/.obsidian/workspace-mobile.json
+**/.obsidian/cache/
+**/.obsidian/graph.json
+
+# --- Logseq 专属忽略 ---
+# 建议加上，忽略 Logseq 的本地缓存和自动备份，防止冲突
+**/logseq/bak/
+**/.logseq/
+
+# --- Python 项目 (mydiary_tools) 专属忽略 ---
+# 你的 Python 代码里生成了 __pycache__，不需要同步
+**/__pycache__/
 *.pyc
-*.log
+# 如果不想同步数据库和日志（看个人需求，一般本地数据库同步容易冲突）
+# *.db 
+# *.log

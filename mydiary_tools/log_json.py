@@ -6,9 +6,9 @@ json_file_path = os.path.join(SCRIPT_DIR, "update.json")
 #print('更新记录文件路径：',json_file_path)
 
 update_list={
-    "version":"1.0.5",
-    "date":"2026-05-04",
-    "description":"和棠棠到图书光写作业，修改下bug。"
+    "version":"1.0.6",
+    "date":"2026-12-10",
+    "description":"修改下。"
 }
         
 
