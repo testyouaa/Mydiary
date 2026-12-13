@@ -19,6 +19,12 @@ deactivate
 框架和库一般都下载在各个项目文件夹里面，互不干扰
 
 [[2026-12]]
+## 跟着《Flask入门教程》学习
+- linux上的文件夹路径
+	`/home/serostar/flask_learn`
+- 远程仓库地址
+	`git@github.com:testyouaa/flask.git`
+- 用的虚拟环境
 # Flask框架笔记
 ### 提交表单步骤
 ```python
