@@ -1,0 +1,13 @@
+{
+  "activeSessionId": "session_mus-epoch-velte",
+  "orderedSessionIds": [
+    "session_mus-epoch-velte"
+  ],
+  "sessions": {
+    "session_mus-epoch-velte": {
+      "title": "新对话",
+      "createdAt": 1797296373790,
+      "updatedAt": 1797296373790
+    }
+  }
+}
