@@ -3,5 +3,5 @@
   "newFileLocation": "current",
   "newFileFolderPath": "00-Inbox",
   "attachmentFolderPath": "./attachment",
-  "livePreview": false
+  "livePreview": true
 }
