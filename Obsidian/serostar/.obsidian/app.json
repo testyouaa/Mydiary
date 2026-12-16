@@ -4,5 +4,6 @@
   "newFileFolderPath": "00-Inbox",
   "attachmentFolderPath": "./attachment",
   "livePreview": true,
-  "alwaysUpdateLinks": true
+  "alwaysUpdateLinks": true,
+  "promptDelete": false
 }

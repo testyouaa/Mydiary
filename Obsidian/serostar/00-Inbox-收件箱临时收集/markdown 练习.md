@@ -1,3 +1,12 @@
+---
+title: Markdown 练习
+date: 2026-12-14 10:25:48
+tags:
+  - 教程
+categories:
+  - 技术
+  - linux
+---
 
 [TOC] Obsidian不支持目录
 ### 图片和网站链接
@@ -22,7 +31,7 @@
 我这段话出自独上西楼博客[^1]
 ~~这是删除用波浪线两个~~
 ~~dg~~
-
+[[lastpast]]
 📝
 
 ### **Emoji**  😃😕
