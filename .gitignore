@@ -21,3 +21,8 @@ Thumbs.db
 # 如果不想同步数据库和日志（看个人需求，一般本地数据库同步容易冲突）
 # *.db 
 # *.log
+
+Mydiary/
+hexo_source/
+Obsidian/
+.env
