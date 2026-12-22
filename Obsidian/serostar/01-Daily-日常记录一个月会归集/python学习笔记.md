@@ -1,4 +1,4 @@
-
+[[欢迎]]
 # 虚拟环境创建（只需一次）
 ```
 
@@ -21,11 +21,12 @@ deactivate
 [[2026-12]]
 ## 跟着《Flask入门教程》学习
 - linux上的文件夹路径
-	`/home/serostar/flask_learn`
+	`/home/serostar/桌面/flask_learn`
 - 远程仓库地址
 	`git@github.com:testyouaa/flask.git`
 - 用的虚拟环境
 # Flask框架笔记
+https://flask-zh.readthedocs.io/tutorial/layout/ 官方的flask 教材 ，做一个博客。 #flask 
 ### 提交表单步骤
 ```python
 
